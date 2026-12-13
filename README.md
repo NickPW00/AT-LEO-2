@@ -21,9 +21,3 @@ python gerador.py
 ```
 
 Cria `cenario_a.txt`, `cenario_b.txt`, `cenario_c.txt` e `desconectada.txt`.
-
-## Rodar os testes
-
-```bash
-pytest
-```
